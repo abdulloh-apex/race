@@ -1,6 +1,6 @@
-# Hex Racers
+# Crown Racers
 
-Hex Racers is a 3D cartoon car racing game that runs in your browser. Race seven rivals for three laps on tracks made of hexagon tiles floating over sea, candy syrup, icy water, lava, slime and neon.
+Crown Racers is a 3D cartoon car racing game that runs in your browser. Race seven rivals for three laps on tracks made of hexagon tiles floating over sea, candy syrup, icy water, lava, slime and neon.
 
 ## Play
 

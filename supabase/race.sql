@@ -1,4 +1,4 @@
--- Hex Racers: race times and wins for the online leaderboard
+-- Crown Racers (first called Hex Racers): race times and wins for the online leaderboard
 -- Run this once in Supabase: SQL Editor -> New query -> paste everything -> Run.
 -- It uses the same players as Powder Rush (public.pr_players), so run Powder Rush's
 -- leaderboard.sql first. Players never sign in: each browser has a secret token.
