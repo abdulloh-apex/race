@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#1b4aa6">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Montserrat:wght@700;800&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
 <style>
 /* Hex Racers: a sunny toy race set of hexagon tiles over sea, candy syrup, ice, lava, slime and neon */
 :root{--ink:#13234a;--go:#35d46a;--go2:#1c9a49;--or:#ffa31a;--or2:#cf7300;--wh2:#b8c4dc;--red:#ff3b5c;--navy:rgba(10,28,72,.78)}
@@ -81,8 +81,12 @@ svg.i{width:20px;height:20px;flex:none}
 #load{align-items:center;justify-content:center;gap:16px}
 .logo{margin:4px auto 0;text-align:center;font-size:clamp(44px,11vw,78px);line-height:.9;transform:rotate(-3deg);color:#fff;text-shadow:0 5px 0 #ff7a1a,0 9px 0 #0e2152,3px 3px 0 #0e2152,-3px 3px 0 #0e2152,3px -3px 0 #0e2152,-3px -3px 0 #0e2152,0 18px 26px rgba(0,0,0,.35)}
 .logo span{color:#ffd23f}
+.credit{align-self:center;display:inline-flex;align-items:center;gap:10px;margin:8px auto 2px;background:linear-gradient(180deg,#1c1c1c,#040404);border:1.5px solid rgba(255,255,255,.9);border-radius:999px;padding:6px 18px 6px 14px;box-shadow:0 0 0 3px rgba(0,0,0,.28),0 10px 22px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.2);white-space:nowrap;pointer-events:none}
+.credit img{height:20px;width:auto;display:block}
+.credit i{width:1px;height:16px;background:rgba(255,255,255,.4)}
+.credit span{font:800 12px/1 Montserrat,Nunito,sans-serif;letter-spacing:.24em;color:#fff;margin-right:-.24em}
 </style>
-<div id="load" class="scr on"><div class="logo f">Hex <span>Racers</span></div><p id="loadMsg" class="hint">Warming up the engines…</p></div>
+<div id="load" class="scr on"><div class="credit"><img src="data:image/webp;base64,UklGRvIDAABXRUJQVlA4TOUDAAAvhsAREFW4jSRJaD7/pNvQSxz/IHs5IiRg23ZszZNtc7Zt28623ff92bbt7/iZm20vu2/2lu1nAvIvE7TGFW4SFGOrmKp831dVv/1Og9uiJzapwVORpJNOuh+Vjg6Ia6pw8FrFZ6PkCmNmD/mdKDHG9BWerHfCBB4WnMjrw/6pZkdjC0rcNPaCuid0jvEaEInHPjVxJbOao+7BNX2c0D2GSCTXdDem1SvR0QVXRVchE0ll3W5asorDOnrdPbolLkFKZa+8S+u1/zx65uAGdNbrFnWW0l7cx33ac3xnkNEG76N9JVFnqVF4J62XXJX1cMO9Wh/pGit7H7q7tC8lVM3cULte4XffUfM+5nHfU1t/hF9fjsRVfDpgWV8MYqHm/ZuObdAX0MR/Ydx3JukXA/voOUHSOk3qG8e+NzHf9G6EvgTjX5zvm2unZp5ek8SVcCfkemc912Bswm4r7SdIWKnt+HBvK79PkL6U8A8TdXpdF8eTK0d2bNmwep6H5fO15yze7peNM1XIhKxNNtiYJNY/z2NdW9OJ1VZ1d2x1krlw1/064s2AxMKudtOOAevWnE2FuXs/mRiQOFflVFYuQJyXhAyGkW9Nc0AwiqwYcH1JBH9zJJFb4+qAH8labMm0Sy2julks1DJjOyCul6jPnBZfL43Ac33cLcGdiBoQz0qcmlioDp6vZ0Jnp8j9UDog3laYyierXhE9oXsMuVLcgt2uJz5UuPnBBS5EZ6/ogu1Bor5CcBLb+yZsZCdMPWwPi1wbkPiyF2IVW7FNwKkHRbYljsIbsMFL+N31IosTzFV8nNDdQwb8VXERzQHx8fLs9gv+LDLxoYJWYmwz5Hki+yCrRH2Rqc0QZ9mjGx61b0A0FJlYBb2FTergcXKJ+iJjmyFPsFGIHljoz4A6Q/vZKQCD//u+/SnwESykhYmSpkqbOViLd0LvJ6tXZlhFc0B4iRIuMs/zvK9QsRLEJd0diaJ9PebjCWKXIlVFI+XyVpKwkgepol6HuQxiMefXQ12TfwPKqNZhHkOfIG4hZnVU7sWPAVegZ0KnRMI6jl0I3a3cytyHCsoLoat4L2SO+Bf1S2FdkGP5qqGCSh1qGV7r8Mx39UspvRzJ+VFDBeWFfNxMRn5Vf2N887MPFZQuQdwCzg3YR8kx9EbeUBlwHsUbMM1uwOHLEnuOZEIDLonOYvoFEBtQ6W0F+TrFx3RPXD3GbUDEVJlR6VyKfaygVKfqmL4Jw2P8EhkVprwRbV/qkdhKlU1R7zSvfIJ1jHFe1Byzu/vFEjKxBvvFDCpYD06e7n4f+wbEBRxlmAnqM61EljA2DtEc8A8DAA==" alt="AD logo"><i></i><span>MADE BY ABDULLOH</span></div><div class="logo f">Hex <span>Racers</span></div><p id="loadMsg" class="hint">Warming up the engines…</p></div>
 
 <style>
 .panel{display:flex;flex-direction:column;align-items:center;gap:10px;width:100%;max-width:580px;margin:0 auto}
@@ -108,6 +112,7 @@ svg.i{width:20px;height:20px;flex:none}
     <button class="chip hidden" id="nameChip" aria-label="Change your racer name"><span class="av" id="pAv">P</span><span class="nm" id="pName">Joining…</span><svg class="vb hidden" id="pVer" aria-label="Verified"><use href="#i-check"/></svg><span class="ed">Edit</span></button>
     <button class="btn wh sm ic" id="setB" aria-label="Settings"><svg class="i"><use href="#i-gear"/></svg></button>
   </div>
+  <div class="credit"><img src="data:image/webp;base64,UklGRvIDAABXRUJQVlA4TOUDAAAvhsAREFW4jSRJaD7/pNvQSxz/IHs5IiRg23ZszZNtc7Zt28623ff92bbt7/iZm20vu2/2lu1nAvIvE7TGFW4SFGOrmKp831dVv/1Og9uiJzapwVORpJNOuh+Vjg6Ia6pw8FrFZ6PkCmNmD/mdKDHG9BWerHfCBB4WnMjrw/6pZkdjC0rcNPaCuid0jvEaEInHPjVxJbOao+7BNX2c0D2GSCTXdDem1SvR0QVXRVchE0ll3W5asorDOnrdPbolLkFKZa+8S+u1/zx65uAGdNbrFnWW0l7cx33ac3xnkNEG76N9JVFnqVF4J62XXJX1cMO9Wh/pGit7H7q7tC8lVM3cULte4XffUfM+5nHfU1t/hF9fjsRVfDpgWV8MYqHm/ZuObdAX0MR/Ydx3JukXA/voOUHSOk3qG8e+NzHf9G6EvgTjX5zvm2unZp5ek8SVcCfkemc912Bswm4r7SdIWKnt+HBvK79PkL6U8A8TdXpdF8eTK0d2bNmwep6H5fO15yze7peNM1XIhKxNNtiYJNY/z2NdW9OJ1VZ1d2x1krlw1/064s2AxMKudtOOAevWnE2FuXs/mRiQOFflVFYuQJyXhAyGkW9Nc0AwiqwYcH1JBH9zJJFb4+qAH8labMm0Sy2julks1DJjOyCul6jPnBZfL43Ac33cLcGdiBoQz0qcmlioDp6vZ0Jnp8j9UDog3laYyierXhE9oXsMuVLcgt2uJz5UuPnBBS5EZ6/ogu1Bor5CcBLb+yZsZCdMPWwPi1wbkPiyF2IVW7FNwKkHRbYljsIbsMFL+N31IosTzFV8nNDdQwb8VXERzQHx8fLs9gv+LDLxoYJWYmwz5Hki+yCrRH2Rqc0QZ9mjGx61b0A0FJlYBb2FTergcXKJ+iJjmyFPsFGIHljoz4A6Q/vZKQCD//u+/SnwESykhYmSpkqbOViLd0LvJ6tXZlhFc0B4iRIuMs/zvK9QsRLEJd0diaJ9PebjCWKXIlVFI+XyVpKwkgepol6HuQxiMefXQ12TfwPKqNZhHkOfIG4hZnVU7sWPAVegZ0KnRMI6jl0I3a3cytyHCsoLoat4L2SO+Bf1S2FdkGP5qqGCSh1qGV7r8Mx39UspvRzJ+VFDBeWFfNxMRn5Vf2N887MPFZQuQdwCzg3YR8kx9EbeUBlwHsUbMM1uwOHLEnuOZEIDLonOYvoFEBtQ6W0F+TrFx3RPXD3GbUDEVJlR6VyKfaygVKfqmL4Jw2P8EhkVprwRbV/qkdhKlU1R7zSvfIJ1jHFe1Byzu/vFEjKxBvvFDCpYD06e7n4f+wbEBRxlmAnqM61EljA2DtEc8A8DAA==" alt="AD logo"><i></i><span>MADE BY ABDULLOH</span></div>
   <div class="logo f">Hex <span>Racers</span></div>
   <div class="grow"></div>
   <div class="panel">

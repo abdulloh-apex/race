@@ -39,6 +39,10 @@ Names and the leaderboard use the same free [Supabase](https://supabase.com) pro
 
 Player names work right away. The Leaderboard button appears by itself once `race.sql` has been run.
 
+## Made by
+
+Made by Abdulloh.
+
 ## Built with
 
 [three.js](https://threejs.org/) (loaded from a CDN), plain HTML, CSS and JavaScript. Everything is in a single `index.html` file, so there's no build step.
